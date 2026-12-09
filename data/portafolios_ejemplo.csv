@@ -1,0 +1,12 @@
+portafolio,activo,rentabilidad_pct,riesgo_pct,monto_usd
+Conservador,Bonos Tesoro,4.5,2.1,50000
+Conservador,Deposito Plazo,3.8,1.2,30000
+Moderado,ETF S&P500,9.5,11.0,45000
+Moderado,Bonos Corporativos,6.2,5.5,25000
+Agresivo,Tech Growth,18.4,22.5,35000
+Agresivo,Cripto Indice,45.0,55.0,15000
+Moderado,ETF S&P500,9.5,11.0,45000
+
+""" Incluye un duplicado intencional y un valor 
+atipico para demostrar la validacion en vivo """
+
